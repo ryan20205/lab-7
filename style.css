@@ -1,0 +1,143 @@
+.menu_bar {
+    background-color: #05659a;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+}
+
+.logo {
+    color: #c3ecf0;
+    font-family: "Rye", serif
+}
+
+.logo span {
+    color: #8c9dba;
+}
+
+.menu_bar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    position: sticky;
+}
+
+.menu_bar ul li {
+    padding: 10px 30px;
+position: sticky;
+}
+
+.menu_bar ul li a {
+    color: #c3ecf0;
+    text-decoration: none;
+    font-size: 20px;
+    transition: all 0.3s;
+    position: sticky;
+} 
+
+
+.menu_bar ul li a:hover {
+    color: #f0ddd6;
+    position: sticky;
+}
+
+.breakers {
+        background-color: #035c8c;
+    height: 10px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    color: #05659a;
+}
+
+.breaker {
+        background-color: #034e77;
+    height: 5px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    color: #05659a;
+}
+.breakerss {
+        background-color: #075077;
+    height: 5px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    color: #05659a;
+}
+
+.L {
+    float: left;
+    padding-right: 20px;
+    position: sticky;
+}
+
+.R {
+    float: right;
+    padding-left: 20px;
+    position: sticky;
+}
+
+.text {
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: "DM Serif Text", serif;
+    position: sticky;
+   
+}
+
+.title {
+      font-family: "Rubik Glitch", system-ui;
+     color: #8c9dba;
+     position: sticky;
+     display: flex;
+     justify-content: center;
+}
+
+.box {
+    border: 2px dashed #f2c3b9;
+    width: 75%;
+}
+
+   
+
+
+table th {
+    border: 1px solid;
+    display: table-cell;
+}
+
+table {
+   font-size: 20px;
+   display: flex;
+   justify-content: center;
+}
+
+nav {
+     font-size: 18px;
+    line-height: 1.5;
+    font-family: "DM Serif Text", serif;
+    background-color: #c3ecf0; 
+display: flex;
+justify-content: center;
+width: 100%;
+}
+
+.text {
+    border: 2px  black;
+    border-style: solid;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    display: flex;
+    overflow: scroll;
+}
+
